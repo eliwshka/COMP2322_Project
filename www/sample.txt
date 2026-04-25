@@ -1,0 +1,5 @@
+This is a sample text file served by the COMP2322 threaded web server.
+Use this file to test:
+- GET /sample.txt
+- HEAD /sample.txt
+- If-Modified-Since with this resource
